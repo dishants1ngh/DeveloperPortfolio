@@ -1,0 +1,149 @@
+========== ls -la ~ ==========
+total 648
+-rw-rw-r--  1 tanu_dishant tanu_dishant   491 Dec 11 03:00 ,-
+drwx------ 68 tanu_dishant tanu_dishant  4096 Dec 13 21:15 .
+drwxr-xr-x  3 root         root          4096 Sep 13 18:28 ..
+-rw-r--r--  1 tanu_dishant tanu_dishant 71568 Dec  9 18:32 {13722279-A250-4F3E-AD7E-169AF2A3F844}.png
+drwxr-xr-x 10 tanu_dishant tanu_dishant  4096 Dec 13 02:39 .9router
+-rw-rw-r--  1 tanu_dishant tanu_dishant 10791 Dec 12 02:30 Admin.jar_report.md
+-rw-rw-r--  1 tanu_dishant tanu_dishant  3098 Dec 13 02:05 analyze_js.py
+drwxr-xr-x 13 tanu_dishant tanu_dishant  4096 Sep 17 16:02 arc-remote-signer
+drwxr-xr-x 13 tanu_dishant tanu_dishant  4096 Oct 18 13:16 ares
+drwxr-xr-x  5 tanu_dishant tanu_dishant  4096 Sep 22 20:34 ares-venv
+drwxr-xr-x 32 tanu_dishant tanu_dishant  4096 Dec 11 20:42 artex
+drwxr-xr-x 40 tanu_dishant tanu_dishant  4096 Dec 11 20:55 ARTEX
+-rw-------  1 tanu_dishant tanu_dishant 77497 Dec 13 02:39 .bash_history
+-rw-r--r--  1 tanu_dishant tanu_dishant   220 Sep 13 18:28 .bash_logout
+-rw-r--r--  1 tanu_dishant tanu_dishant  6024 Dec 10 17:21 .bashrc
+-rw-r--r--  1 tanu_dishant tanu_dishant  5635 Dec 10 16:17 .bashrc.bak.1796899657
+-rw-r--r--  1 tanu_dishant tanu_dishant  3526 Sep 13 18:28 .bashrc.original
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Nov 28 13:01 bugbounty
+-rw-r--r--  1 tanu_dishant tanu_dishant 12764 Dec  7 03:42 bug_report (1).txt
+-rw-r--r--  1 tanu_dishant tanu_dishant    25 Dec  8 14:57 bug_report (1).txt:Zone.Identifier
+-rw-r--r--  1 tanu_dishant tanu_dishant  4634 Dec  9 16:44 bug_report.txt
+drwxrwxr-x  9 tanu_dishant tanu_dishant  4096 Dec  9 18:31 burp-mcp-server
+drwxr-xr-x 18 tanu_dishant tanu_dishant  4096 Dec 10 22:47 .cache
+drwxr-xr-x 13 tanu_dishant tanu_dishant  4096 Dec 10 22:08 .claude
+-rw-------  1 tanu_dishant tanu_dishant 11814 Dec 10 22:09 .claude.json
+drwxr-xr-x  2 tanu_dishant tanu_dishant  4096 Dec 10 16:15 .cline
+drwxr-xr-x  6 tanu_dishant tanu_dishant  4096 Dec 10 16:33 .codex
+drwxr-xr-x 29 tanu_dishant tanu_dishant  4096 Dec 11 03:06 .config
+drwxr-xr-x  4 tanu_dishant tanu_dishant  4096 Sep 16 21:49 .cua-driver
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Dec 12 03:26 CVE-2022-46463
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Dec 11 19:45 CVE-2024-23897
+-rwxrwxr-x  1 tanu_dishant tanu_dishant  6609 Dec 13 00:33 cve-2025-9943-poc.py
+-rw-r--r--  1 tanu_dishant tanu_dishant  4169 Dec 13 00:33 CVE.py
+drwxr-xr-x  8 tanu_dishant tanu_dishant  4096 Dec 13 21:19 DeveloperPortfolio
+drwx------  2 tanu_dishant tanu_dishant  4096 Dec  3 00:15 Downloads
+drwxr-xr-x  2 tanu_dishant tanu_dishant  4096 Dec  9 20:21 dox
+-rw-rw-r--  1 tanu_dishant tanu_dishant  2861 Dec 13 01:16 enum_69x.py
+drwx------  4 tanu_dishant tanu_dishant  4096 Dec 10 18:25 .fcc
+drwxrwxr-x  2 tanu_dishant tanu_dishant  4096 Dec 12 12:45 .gf
+drwxr-xr-x  4 tanu_dishant tanu_dishant  4096 Nov 27 18:12 go
+drwxr-xr-x  6 tanu_dishant tanu_dishant  4096 Dec 10 16:19 .grok
+drwxr-xr-x  5 tanu_dishant tanu_dishant  4096 Dec 10 20:38 HACKBOT
+drwxr-xr-x  2 tanu_dishant tanu_dishant  4096 Dec 10 16:18 .headroom
+drwx------ 43 tanu_dishant tanu_dishant  4096 Dec 13 21:19 .hermes
+-rw-r--r--  1 tanu_dishant tanu_dishant   160 Oct 18 13:48 hosts.txt
+drwxr-xr-x 12 tanu_dishant tanu_dishant  4096 Dec  1 14:43 httpx
+-rw-r--r--  1 tanu_dishant tanu_dishant     0 Oct 18 13:48 httpx_results.txt
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Oct 20 00:42 hunt
+drwxr-xr-x  4 tanu_dishant tanu_dishant  4096 Dec 10 23:20 hunts
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Sep 20 11:52 ingestion_service
+drwxr-xr-x  4 tanu_dishant tanu_dishant  4096 Nov 26 00:53 .java
+drwxr-xr-x  4 tanu_dishant tanu_dishant  4096 Oct 21 23:17 jev-project
+-rw-r--r--  1 tanu_dishant tanu_dishant   872 Oct 20 14:40 live.txt
+drwxr-xr-x  7 tanu_dishant tanu_dishant  4096 Sep 22 20:42 .local
+-rw-r--r--  1 tanu_dishant tanu_dishant   163 Dec 10 17:55 Modelfile
+-rw-r--r--  1 tanu_dishant tanu_dishant    56 Dec 10 17:58 Modelfile-16k
+drwxrwxr-x  3 tanu_dishant tanu_dishant  4096 Dec  9 02:16 .mongodb
+drwxr-xr-x 12 tanu_dishant tanu_dishant  4096 Dec  9 01:29 mongodb-mcp-server
+drwxr-xr-x  2 tanu_dishant tanu_dishant  4096 Sep 13 20:56 mtn
+drwxr-xr-x  4 tanu_dishant tanu_dishant  4096 Sep 27 19:35 neofetch
+-rw-r--r--  1 tanu_dishant tanu_dishant     0 Dec 12 19:00 New Text Document.txt
+drwxr-xr-x  6 tanu_dishant tanu_dishant  4096 Sep 17 17:30 .npm
+-rw-------  1 tanu_dishant tanu_dishant    22 Nov 23 23:04 .npmrc
+drwx------ 16 tanu_dishant tanu_dishant  4096 Dec 10 13:21 nuclei-templates
+drwxr-xr-x  6 tanu_dishant tanu_dishant  4096 Oct  4 16:38 numint
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Dec 10 18:01 .ollama
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Dec 10 16:15 .opencode
+drwxr-xr-x  4 tanu_dishant tanu_dishant  4096 Oct 20 14:50 pfm
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Dec 10 16:14 .pi
+-rw-------  1 tanu_dishant tanu_dishant  1810 Dec  8 15:08 poc.sh.save.1
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Dec 13 20:41 portfolio
+-rw-rw-r--  1 tanu_dishant tanu_dishant  2563 Dec 13 02:24 port_scan_8443.py
+-rw-r--r--  1 tanu_dishant tanu_dishant   896 Dec 10 16:18 .profile
+-rw-r--r--  1 tanu_dishant tanu_dishant     7 Sep 13 19:17 .python_history
+drwxr-xr-x 10 tanu_dishant tanu_dishant  4096 Dec 11 03:06 quickstart
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Dec 11 17:15 recon
+-rw-rw-r--  1 tanu_dishant tanu_dishant 12152 Dec 12 20:21 recon_js_analyzer.py
+-rw-rw-r--  1 tanu_dishant tanu_dishant  2888 Dec 13 00:42 recon_target.py
+drwxrwxr-x  5 tanu_dishant tanu_dishant  4096 Dec 11 01:07 repos
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Dec 11 03:06 research
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Dec 12 14:39 RFB
+drwxr-xr-x 14 tanu_dishant tanu_dishant  4096 Sep 13 20:12 seclists
+drwxr-xr-x  5 tanu_dishant tanu_dishant  4096 Nov 27 18:12 shortscan
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Oct 18 13:17 software-development
+-rw-rw-r--  1 tanu_dishant tanu_dishant 10457 Dec  9 00:01 ssrf_report.md
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Sep 13 19:12 .strix
+-rw-r--r--  1 tanu_dishant tanu_dishant  1868 Oct 20 14:39 subs.txt
+-rw-r--r--  1 tanu_dishant tanu_dishant     0 Sep 13 18:29 .sudo_as_admin_successful
+-rwxr-xr-x  1 tanu_dishant tanu_dishant  1229 Sep 27 19:57 sysinfo
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Dec 10 21:36 targets
+-rw-r--r--  1 tanu_dishant tanu_dishant   830 Oct 18 13:16 test_deepseek.py
+-rw-rw-r--  1 tanu_dishant tanu_dishant  4289 Dec 12 22:32 test_redirects.py
+-rw-r--r--  1 tanu_dishant tanu_dishant   918 Sep 17 17:55 test_ssrf.mjs
+drwxr-xr-x  4 tanu_dishant tanu_dishant  4096 Oct 20 00:41 tools
+drwxr-xr-x  3 tanu_dishant tanu_dishant  4096 Nov 29 13:54 .venvs
+drwxr-xr-x  2 tanu_dishant tanu_dishant  4096 Sep 22 20:25 veritas
+drwxr-xr-x  6 tanu_dishant tanu_dishant  4096 Sep 22 21:54 VERITAS
+drwxr-xr-x 14 tanu_dishant tanu_dishant  4096 Oct 20 15:01 weblate_src
+-rw-r--r--  1 tanu_dishant tanu_dishant   308 Dec 12 02:19 .wget-hsts
+drwxrwxr-x  2 tanu_dishant tanu_dishant  4096 Dec 10 23:26 wordlist
+drwxr-xr-x  6 tanu_dishant tanu_dishant  4096 Dec 12 02:21 wordlists
+-rw-r--r--  1 tanu_dishant tanu_dishant   147 Oct 18 13:48 wordlist.txt
+-rw-------  1 tanu_dishant tanu_dishant   107 Sep 27 13:22 .Xauthority
+drwxr-xr-x  6 tanu_dishant tanu_dishant  4096 Dec 12 03:45 xssFinder
+drwxr-xr-x  8 tanu_dishant tanu_dishant  4096 Dec 12 03:06 XSStrike
+drwxr-xr-x  4 tanu_dishant tanu_dishant  4096 Nov 30 12:53 ZEISS
+-rw-r--r--  1 tanu_dishant tanu_dishant   425 Dec 10 16:18 .zprofile
+-rw-------  1 tanu_dishant tanu_dishant   637 Dec 10 17:46 .zsh_history
+-rw-r--r--  1 tanu_dishant tanu_dishant 11404 Dec 10 17:39 .zshrc
+drwxr-xr-x 25 tanu_dishant tanu_dishant  4096 Oct 20 01:59 zulip
+
+========== ps aux | head -10 ==========
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  25548 15420 ?        Ss   20:24   0:00 /sbin/init
+root           2  0.0  0.0   3180  2212 hvc0     Sl+  20:24   0:00 /init
+root           6  0.0  0.0   3180  2040 hvc0     Sl+  20:24   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          38  0.0  0.1  50640 16896 ?        Ss   20:24   0:00 /usr/lib/systemd/systemd-journald
+root          47  0.0  0.1  36124 12280 ?        Ss   20:24   0:00 /usr/lib/systemd/systemd-udevd
+root          71  0.0  0.0   4304  2804 ?        Ss   20:24   0:00 /usr/sbin/cron -f
+message+      72  0.0  0.0   8200  4692 ?        Ss   20:24   0:00 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root          77  0.0  0.0  18100  9128 ?        Ss   20:24   0:00 /usr/lib/systemd/systemd-logind
+root          78  0.2  0.4 1291456 45756 ?       Ssl  20:24   0:07 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
+
+========== df -h ==========
+Filesystem      Size  Used Avail Use% Mounted on
+none            4.9G     0  4.9G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+none            4.9G  4.0K  4.9G   1% /mnt/wsl
+drivers         931G  218G  714G  24% /usr/lib/wsl/drivers
+/dev/sdd       1007G   59G  898G   7% /
+none            4.9G   40K  4.9G   1% /mnt/wslg
+none            4.9G     0  4.9G   0% /usr/lib/wsl/lib
+rootfs          4.9G  2.8M  4.9G   1% /init
+none            4.9G     0  4.9G   0% /dev
+none            4.9G  756K  4.9G   1% /run
+none            4.9G     0  4.9G   0% /run/lock
+none            4.9G     0  4.9G   0% /run/shm
+none            4.9G   80K  4.9G   1% /mnt/wslg/versions.txt
+none            4.9G   80K  4.9G   1% /mnt/wslg/doc
+C:\             931G  218G  714G  24% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           995M   16K  995M   1% /run/user/1000
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+
+========== free -h ==========
+               total        used        free      shared  buff/cache   available
+Mem:           9.7Gi       1.0Gi       8.4Gi        22Mi       477Mi       8.7Gi
+Swap:          4.0Gi          0B       4.0Gi
